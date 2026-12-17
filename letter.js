@@ -86,7 +86,7 @@ nextButton.addEventListener("click", () => {
 });
 
 backHome.addEventListener("click", () => {
-    window.location.href = "loveletter.html";
+    window.location.href = "index.html";
 });
 
 readAgain.addEventListener("click", () => {
