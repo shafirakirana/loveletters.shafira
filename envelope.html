@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Letter for You</title>
+    <link rel="stylesheet" href="envelope.css">
+</head>
+<body class="envelope-body">
+
+    <main class="envelope-page">
+        <p class="envelope-caption">SOMETHING HAS BEEN LEFT FOR YOU</p>
+
+        <div class="big-envelope" id="bigEnvelope">
+            <div class="big-envelope-back"></div>
+
+            <div class="big-letter" id="bigLetter">
+                <span class="letter-small">A LETTER</span>
+                <span class="letter-title">Just for you</span>
+                <span class="letter-heart">♎︎︎</span>
+            </div>
+
+            <div class="big-envelope-left"></div>
+            <div class="big-envelope-right"></div>
+            <div class="big-envelope-front"></div>
+            <div class="big-envelope-flap"></div>
+
+            <div class="wax-seal" id="waxSeal"> ♌︎</div>
+        </div>
+
+        <p class="envelope-instruction" id="envelopeInstruction">
+          written just for you
+        </p>
+
+        <button class="envelope-open-button" id="revealLetter">
+            OPEN THE LETTER <span>↗</span>
+        </button>
+
+        <p class="envelope-footer">please tap the screen after you read the letter</p>
+    </main>
+
+    <script>
+        const button = document.getElementById("revealLetter");
+        const envelope = document.getElementById("bigEnvelope");
+        const instruction = document.getElementById("envelopeInstruction");
+
+        button.addEventListener("click", () => {
+            envelope.classList.add("opened");
+            instruction.textContent = "A little message, just for you";
+            button.textContent = "READ THE LETTER  →";
+
+            button.onclick = () => {
+                window.location.href = "letter.html";
+            };
+        });
+    </script>
+
+</body>
+</html>

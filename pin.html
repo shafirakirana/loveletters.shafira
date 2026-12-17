@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Secret</title>
+
+    <link rel="stylesheet" href="pin.css">
+</head>
+<body class="pin-body">
+
+    <main class="pin-page">
+        <div class="pin-card">
+
+            <p class="pin-top">SOMETHING SECRET</p>
+
+            <div class="pin-divider">
+                <span></span> ♎︎︎ <span></span>
+            </div>
+
+            <p class="pin-number">NO. 001 — A LITTLE SECRET</p>
+
+            <h1>Before you<br><i>begin.</i></h1>
+
+            <p class="pin-description">
+                A little secret is waiting<br>
+                for the right person to find it
+            </p>
+
+            <div class="pin-label">ENTER THE SECRET CODE</div>
+
+            <div class="pin-input-area">
+                <div class="pin-boxes">
+                    <span class="pin-box"></span>
+                    <span class="pin-box"></span>
+                    <span class="pin-box"></span>
+                    <span class="pin-box"></span>
+                </div>
+
+                <input
+                    type="password"
+                    id="pinInput"
+                    maxlength="4"
+                    inputmode="numeric"
+                    autocomplete="off"
+                    aria-label="Four digit PIN"
+                >
+            </div>
+
+            <p id="pinMessage"></p>
+
+            <button id="submitPin" class="pin-button">
+                UNLOCK THE LETTER <span>↗</span>
+            </button>
+
+            <p class="pin-hint">hint: our birthday</p>
+
+            <div class="pin-bottom">
+                <span>with love..</span>
+                <span>♡</span>
+            </div>
+
+        </div>
+    </main>
+<script src="pin.js"></script>
+</body>
+</html>

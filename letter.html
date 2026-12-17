@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letters, Just for You</title>
+    <link rel="stylesheet" href="letter.css">
+</head>
+<body class="letter-body">
+
+    <main class="letter-page">
+
+        <header class="letter-header">
+            <p> TAP THE SCREEN </p>
+            <span></span>
+        </header>
+
+        <section class="letter-counter">
+            <span id="pageNumber">01</span>
+            <span class="counter-line"></span>
+            <span id="totalPages">03</span>
+        </section>
+
+        <article class="letter-paper" id="letterPaper">
+
+            <div class="paper-decoration">♎︎</div>
+
+            <p class="letter-date" id="letterDate">
+                A LITTLE NOTE
+            </p>
+
+            <h1 id="letterTitle">
+                To you,
+            </h1>
+
+            <div class="letter-content" id="letterContent">
+                Your words will live here.
+            </div>
+
+            <div class="letter-signature" id="letterSignature">
+                With love, ♡
+            </div>
+
+            <div class="paper-bottom">✿</div>
+
+        </article>
+
+        <nav class="letter-navigation">
+    <button id="prevLetter" disabled>
+        ← PREVIOUS
+    </button>
+
+    <button id="nextLetter">
+        NEXT LETTER →
+    </button>
+</nav>
+
+<div id="endingOptions" class="ending-options">
+    <p>AND THAT'S ALL, FOR NOW ⋆.˚໑ ݁༝ ۫ ׅ</p>
+    <h2>Until next time.</h2>
+    <button id="backHome">BACK TO FIRST PAGE ↗</button>
+    <button id="readAgain">READ AGAIN ↻</button>
+</div>
+
+        <footer class="letter-footer">
+            SOME WORDS ARE MEANT TO BE KEPT.
+        </footer>
+
+    </main>
+  <audio id="backgroundMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+    <script src="letter.js"></script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+
+/* ===== NEW PIN DESIGN ===== */
+
+.pin-body {
+    margin: 0;
+    min-height: 100vh;
+    background: #211710;
+    color: #eadcc8;
+}
+
+.pin-page {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 28px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(ellipse at center, #38271e 0%, #211710 75%);
+}
+
+.pin-card {
+    width: 100%;
+    max-width: 390px;
+    box-sizing: border-box;
+    position: relative;
+    padding: 38px 28px 25px;
+    text-align: center;
+    background: #eee3d2;
+    color: #39291f;
+    border: 1px solid #b89b77;
+    outline: 1px solid rgba(184,155,119,.35);
+    outline-offset: 7px;
+    box-shadow: 0 25px 60px rgba(0,0,0,.35);
+    animation: fadeUp .9s ease both;
+}
+
+.pin-top {
+    font-family: 'Lora', serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: #94775a;
+}
+
+.pin-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+    color: #a48661;
+    font-size: 15px;
+}
+
+.pin-divider span {
+    width: 42px;
+    height: 1px;
+    background: #c9b69b;
+}
+
+.pin-number {
+    font-family: 'Lora', serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #9b8061;
+    margin-bottom: 22px;
+}
+
+.pin-card h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(52px, 12vw, 64px);
+    font-weight: 400;
+    line-height: .88;
+    letter-spacing: -1.5px;
+    color: #38271e;
+}
+
+.pin-card h1 i {
+    color: #987653;
+    font-weight: 400;
+}
+
+.pin-description {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    line-height: 1.4;
+    color: #806b57;
+    margin: 22px 0 30px;
+}
+
+.pin-label {
+    font-family: 'Lora', serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #987b5c;
+    margin-bottom: 15px;
+}
+
+.pin-input-area {
+    width: 220px;
+    max-width: 100%;
+    position: relative;
+    margin: 0 auto;
+}
+
+.pin-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.pin-box {
+    width: 43px;
+    height: 48px;
+    box-sizing: border-box;
+    display: grid;
+    place-items: center;
+    border: 1px solid #c7b49a;
+    background: #e7d9c5;
+    border-radius: 5px;
+    transition: .25s ease;
+}
+
+.pin-box.active {
+    border-color: #8b6948;
+    background: #f7efe3;
+}
+
+.pin-input-area input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: .01;
+    cursor: text;
+    font-size: 16px;
+}
+
+#pinMessage {
+    min-height: 17px;
+    margin: 12px 0 5px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    color: #a05e4d;
+}
+
+.pin-button {
+    margin-top: 15px;
+    padding: 15px 27px;
+    border: none;
+    border-radius: 40px;
+    background: #493326;
+    color: #f2e6d5;
+    font-family: 'Lora', serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .35s ease;
+}
+
+.pin-button span {
+    margin-left: 10px;
+}
+
+.pin-button:hover {
+    background: #76563d;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(67,45,30,.2);
+}
+
+.pin-button:active {
+    transform: scale(.97);
+}
+
+.pin-hint {
+    margin-top: 23px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #967b5e;
+}
+
+.pin-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #d5c5ad;
+    padding-top: 14px;
+    margin-top: 30px;
+    color: #a48a6b;
+    font-family: 'Lora', serif;
+    font-size: 7px;
+    letter-spacing: 2px;
+}
+
+.pin-bottom span:last-child {
+    font-size: 15px;
+}
+
+@media (max-width: 480px) {
+    .pin-page {
+        padding: 25px 25px;
+    }
+
+    .pin-card {
+        padding: 35px 20px 23px;
+    }
+}
+.pin-card {
+    border-radius: 24px !important;
+    overflow: hidden;
+}
+
+/* ===== SOFT BOUNCE ANIMATION ===== */
+
+.pin-card {
+    animation: paperBounce 1.2s cubic-bezier(.34, 1.56, .64, 1) both;
+    transform-origin: center;
+}
+
+@keyframes paperBounce {
+    0% {
+        opacity: 0;
+        transform: translateY(45px) scale(.94);
+    }
+    65% {
+        opacity: 1;
+        transform: translateY(-8px) scale(1.015);
+    }
+    82% {
+        transform: translateY(3px) scale(.995);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.pin-button {
+    transition: transform .35s cubic-bezier(.34, 1.56, .64, 1),
+                background .3s ease,
+                box-shadow .3s ease;
+}
+
+.pin-button:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 9px 20px rgba(57, 39, 28, .2);
+}
+
+.pin-button:active {
+    transform: scale(.92);
+}
+@keyframes wrongShake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+}
+
+.wrong-pin {
+    animation: wrongShake .4s ease !important;
+}
